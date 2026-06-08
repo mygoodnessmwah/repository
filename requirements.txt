@@ -1,2 +1,9 @@
 requests
 rich
+httpx
+pydantic
+sqlalchemy
+textual
+typer
+pytest
+pytest-asyncio
